@@ -24,6 +24,9 @@ public class Main {
         String model = System.getenv().getOrDefault("OPENAI_MODEL", "gpt-4o-mini");
 
 
+
+
+
         //Client
         OpenAIAsyncClient client = new OpenAIClientBuilder()
                 .credential(new KeyCredential(apiKey))
